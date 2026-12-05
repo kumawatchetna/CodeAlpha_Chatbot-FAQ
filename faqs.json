@@ -1,0 +1,54 @@
+[
+  {
+    "question": "What is the CodeAlpha AI internship?",
+    "answer": "The CodeAlpha AI internship provides hands-on experience in AI model development, machine learning workflows, and real-time data processing, with mentorship and project-based learning."
+  },
+  {
+    "question": "What are the benefits or perks of the internship?",
+    "answer": "The listed perks include an internship offer letter, QR-verified completion certificate, unique ID certificate, a letter of recommendation based on performance, job opportunities or placement support, and resume-building support."
+  },
+  {
+    "question": "How many tasks do I need to complete?",
+    "answer": "The instructions say to complete any 2 or 3 of the 4 listed tasks. The important note says completing only one task is considered incomplete and a certificate will not be issued."
+  },
+  {
+    "question": "Which AI tasks are available?",
+    "answer": "The four listed tasks are: (1) Language Translation Tool, (2) Chatbot for FAQs, (3) Music Generation with AI, and (4) Object Detection and Tracking."
+  },
+  {
+    "question": "What should I do after completing my project?",
+    "answer": "Upload your complete source code to GitHub in a repository named CodeAlpha_ProjectName, post a video explanation of your project on LinkedIn with the GitHub repository link, and submit the completed task using the submission form."
+  },
+  {
+    "question": "Where do I submit my completed task?",
+    "answer": "The submission form will be shared in your respective WhatsApp group. Submit your completed task only through that form and follow the form instructions carefully."
+  },
+  {
+    "question": "Do I need to share my internship status on LinkedIn?",
+    "answer": "Yes. The instructions ask interns to share their internship status on LinkedIn and tag @CodeAlpha."
+  },
+  {
+    "question": "What is required for the FAQ chatbot task?",
+    "answer": "Collect questions and answers about a topic or product, preprocess the text using an NLP library such as NLTK or SpaCy, match user questions to the most similar FAQ using cosine similarity or intent matching, and display the best-matching answer. A simple chat UI is optional."
+  },
+  {
+    "question": "What is required for the language translation tool?",
+    "answer": "Create an interface where users enter text and select source and target languages. Use a translation API such as Google Translate API or Microsoft Translator, send the text to the API, and display the translated result. Copy and text-to-speech features are optional."
+  },
+  {
+    "question": "What is required for AI music generation?",
+    "answer": "Collect MIDI music data, preprocess it into note sequences (for example with music21), build and train a model such as an RNN/LSTM or GAN, and convert generated sequences to MIDI for playback or saving as audio."
+  },
+  {
+    "question": "What is required for object detection and tracking?",
+    "answer": "Use webcam or video input with OpenCV, apply a pre-trained model such as YOLO or Faster R-CNN, draw bounding boxes and labels on detected objects, and use a tracker such as SORT or Deep SORT to show tracking IDs in real time."
+  },
+  {
+    "question": "What is the CodeAlpha website?",
+    "answer": "The website listed in the instructions is www.codealpha.tech."
+  },
+  {
+    "question": "How can I contact CodeAlpha?",
+    "answer": "The contact details listed are WhatsApp: +91 9336576683; Email: services@codealpha.tech and services.codealpha@gmail.com."
+  }
+]
